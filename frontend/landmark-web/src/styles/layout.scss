@@ -1,0 +1,24 @@
+.flex_row {
+  display: flex;
+  flex-direction: row;
+}
+
+.flex_col {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex_center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.w_full {
+  width: 100%;
+}
+
+.h_full {
+  height: 100%;
+}
+
