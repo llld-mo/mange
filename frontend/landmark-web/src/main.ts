@@ -8,7 +8,11 @@ import router from './router'
 import { use_auth_store } from './stores/auth_store'
 
 import './styles/index.scss'
-import './mock'
+
+const use_mock = String(import.meta.env.VITE_USE_MOCK ?? '').toLowerCase() === 'true'
+if (use_mock) {
+  import('./mock')
+}
 
 const app = createApp(App)
 
