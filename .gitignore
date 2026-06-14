@@ -113,6 +113,18 @@ ENV/
 env.bak/
 venv.bak/
 
+# Node
+node_modules/
+.npm-cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local folders
+prototype/
+backend-worktree/
+
 # Spyder project settings
 .spyderproject
 .spyproject
